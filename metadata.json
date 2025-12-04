@@ -1,0 +1,8 @@
+{
+  "name": "Kisan Sahayak AI",
+  "description": "An AI-powered agricultural advisor for small farmers in India, providing localized crop advisories, disease detection, and market insights.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
